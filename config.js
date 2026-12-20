@@ -8,6 +8,6 @@
   ※ ここに入れるのは公開して問題ないURLだけ。APIキーは絶対に入れない。
 */
 window.SITE_CONFIG = {
-  paymentLink: "https://buy.stripe.com/test_bJe5kFaY67eGcra9XmbjW00",   // Stripe 支払いリンク（月額500円）
+  paymentLink: "https://buy.stripe.com/test_cNifZj0js6aC8aU0mMbjW01",   // Stripe 支払いリンク（3か月プログラム）
   portalUrl: "https://billing.stripe.com/p/login/test_bJe5kFaY67eGcra9XmbjW00"      // Stripe お支払い管理ページ（解約・カード変更）
 };
